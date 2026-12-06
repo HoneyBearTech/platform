@@ -104,7 +104,7 @@ netaddr==0.8.0
     # via -r requirements.in
 nodeenv==1.7.0
     # via pre-commit
-oauthlib==4.0.0
+oauthlib==4.0.1
     # via requests-oauthlib
 packaging==21.3
     # via
