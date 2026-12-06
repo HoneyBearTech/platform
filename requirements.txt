@@ -66,11 +66,11 @@ google-auth==2.14.0
     # via kubernetes
 identify==2.5.8
     # via pre-commit
-idna==3.4
+idna==3.15
     # via requests
 importlib-resources==6.4.5
     # via jsonschema
-jinja2==3.1.2
+jinja2==3.1.6
     # via
     #   ansible-core
     #   cookiecutter
