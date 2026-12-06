@@ -195,7 +195,7 @@ urllib3==2.8.0
     # via
     #   kubernetes
     #   requests
-virtualenv==21.14.9
+virtualenv==21.14.13
     # via pre-commit
 wcmatch==11.2
     # via ansible-lint
