@@ -29,7 +29,7 @@ services:
     image: grafana/grafana:latest
     user: "1000"
     volumes:
-    - ./grafana:/var/lib/grafana
+      - ./grafana:/var/lib/grafana
     ports:
       - "4090:3000" #you might need to change this
     restart: unless-stopped

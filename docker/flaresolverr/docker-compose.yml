@@ -1,6 +1,6 @@
 version: '3'
 services:
- flaresolverr:
+  flaresolverr:
     image: ghcr.io/flaresolverr/flaresolverr:latest
     container_name: flaresolverr
     environment:

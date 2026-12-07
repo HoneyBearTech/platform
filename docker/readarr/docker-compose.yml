@@ -1,6 +1,6 @@
 version: '3'
 services:
- readarr:
+  readarr:
     image: lscr.io/linuxserver/readarr:develop
     container_name: readarr_books
     environment:
@@ -14,5 +14,5 @@ services:
       - 8787:8787
     restart: unless-stopped
 volumes:
-    readarr:
-        external: false
+  readarr:
+    external: false

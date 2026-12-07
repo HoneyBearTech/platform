@@ -1,6 +1,6 @@
 version: '3'
 services:
- bazarr:
+  bazarr:
     image: lscr.io/linuxserver/bazarr:latest
     container_name: bazarr
     environment:
@@ -14,5 +14,5 @@ services:
       - 6767:6767
     restart: unless-stopped
 volumes:
-    bazarr:
-        external: false
+  bazarr:
+    external: false

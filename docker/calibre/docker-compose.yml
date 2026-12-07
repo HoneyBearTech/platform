@@ -1,6 +1,6 @@
 version: '3'
 services:
- calibre:
+  calibre:
     image: lscr.io/linuxserver/calibre:latest
     container_name: calibre
     security_opt:
@@ -19,5 +19,5 @@ services:
       - 6061:8081
     restart: unless-stopped
 volumes:
-    calibre:
-        external: false
+  calibre:
+    external: false

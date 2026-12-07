@@ -9,9 +9,9 @@
         name: dozzle
         state: started
         env:
-           PUID: "1000"
-           PGID: "1000"
-           TZ: "America/Chicago"
+          PUID: "1000"
+          PGID: "1000"
+          TZ: "America/Chicago"
         ports:
           - "4040:8080"
         volumes:

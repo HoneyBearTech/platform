@@ -1,6 +1,6 @@
 version: '3'
 services:
- tautulli:
+  tautulli:
     image: lscr.io/linuxserver/tautulli:latest
     container_name: tautulli
     environment:
@@ -13,5 +13,5 @@ services:
       - 8181:8181
     restart: unless-stopped
 volumes:
-    tautulli:
-        external: false
+  tautulli:
+    external: false

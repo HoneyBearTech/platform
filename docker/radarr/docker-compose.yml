@@ -1,6 +1,6 @@
 version: '3'
 services:
- radarr:
+  radarr:
     image: lscr.io/linuxserver/radarr:latest
     container_name: radarr
     environment:
@@ -15,5 +15,5 @@ services:
       - 7878:7878
     restart: unless-stopped
 volumes:
-    radarr:
-        external: false
+  radarr:
+    external: false
