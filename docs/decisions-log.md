@@ -3,6 +3,41 @@
 Why maintenance changes were made the way they were, newest first. What shipped is in the
 [pass map](pass-map.md).
 
+## 2026-12-07: precommit-checks-pass
+
+**Decision:** make the existing pre-commit checks pass as they are, by fixing the files rather than loosening the
+checks. The automatic fixers and an even re-indent handle about 150 files; three files that could never have worked
+are repaired; ansible-lint moves to a release that runs on Python 3.12, with its smallest rule set.
+
+- **Strict YAML rules kept:** turning off yamllint's indentation rule would have needed far less work, but the
+  uneven indentation would have stayed in the files and the check would no longer guard it. Every re-indented file
+  was compared before and after: the data it holds is unchanged.
+- **ansible-lint 26.11.1, profile `min`:** 6.8.6 crashes on Python 3.12, and pinning its old dependencies only moves
+  the crash. The current release with the `min` profile catches playbooks that can't load; the stricter profiles
+  would report about 700 style issues today (a later job). The hook is told to use CI's Python, because its own
+  setting asks for a newer one.
+- **Left out of ansible-lint:** the k3s starter (it has its own settings), the cluster test scenarios, the
+  encrypted `ansible/playbooks/tailscale_auth.yml` (not a playbook), and the root copies of `site.yml`, `reset.yml`
+  and `reboot.yml` (their roles live in the starter folder).
+- **The k3s starter's workflow copies** (`ansible/k3s/.github/`) can't be edited by the team. They are left out only
+  of the two checks that would change or fail on their Windows line endings (yamllint and the CRLF remover); the
+  secret, merge-conflict and shell-script checks still cover them.
+- **`community.docker` added to `requirements.yml`, limited to 4.8.x:** the Docker playbooks use it, and 5.x needs
+  ansible-core 2.17 while `requirements.txt` pins 2.16.
+- **Playbook repairs:** `docker-atlas-stack.yml` and `ufw-webservers.yml` listed other playbooks inside a task list,
+  where Ansible doesn't accept them; they now sit at the top level, as in `ufw-docker-combined.yml`. Each import
+  keeps its own condition, as written.
+- **`/ansible.log` ignored:** `ansible.cfg` writes it to the repository root on every lint run.
+
+**Rejected review findings:**
+- "Add host conditions to the Dozzle and Watchtower imports in `docker-atlas-stack.yml`": they have none on `main`
+  either; which hosts should run them is the owner's call, so the file keeps them as written (raised with the owner).
+- "Pin `community.docker` exactly": the other four collections aren't pinned either; pinning them together is a
+  separate job (see the roadmap). The 4.8.x range keeps it on releases that support the pinned ansible-core.
+- "Make the group conditions in `docker-atlas-stack.yml` skip safely when a group is missing" and "replace the
+  removed `yaml` output setting in `ansible.cfg`": both were already on `main` and are outside this job; they are on
+  the roadmap.
+
 ## 2026-11-20: remove-private-ips
 
 **Decision:** the home network's addresses are replaced in place with placeholders from `192.0.2.0/24`, the

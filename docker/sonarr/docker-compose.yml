@@ -1,6 +1,6 @@
 version: '3'
 services:
- sonarr:
+  sonarr:
     image: lscr.io/linuxserver/sonarr:latest
     container_name: sonarr
     environment:
@@ -15,5 +15,5 @@ services:
       - 8989:8989
     restart: unless-stopped
 volumes:
-    sonarr:
-        external: false
+  sonarr:
+    external: false

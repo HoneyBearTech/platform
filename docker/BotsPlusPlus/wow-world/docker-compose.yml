@@ -16,7 +16,7 @@ services:
       - ./wow-world/opt/trinitycore/bin/vmaps:/opt/trinitycore/bin/vmaps
       - ./wow-world/opt/trinitycore/logs:/opt/trinitycore/logs/
     ports:
-      - 8085:8085 
+      - 8085:8085
     restart: unless-stopped
     security_opt:
       - no-new-privileges:true

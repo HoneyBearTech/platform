@@ -1,13 +1,13 @@
 version: '3'
 services:
- uptime-kuma:
+  uptime-kuma:
     image: louislam/uptime-kuma:1
     container_name: uptime-kuma
     volumes:
       - uptime_kuma:/app/data
     ports:
       - 3001:3001  # <Host Port>:<Container Port>
-    restart: always    
+    restart: always
 volumes:
-    uptime_kuma:
-        external: false
+  uptime_kuma:
+    external: false

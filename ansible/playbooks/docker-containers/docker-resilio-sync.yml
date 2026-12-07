@@ -5,17 +5,17 @@
   tasks:
     - name: Create new data volume for container
       community.docker.docker_volume:
-       name: resilio-sync-data
+        name: resilio-sync-data
     - name: Deploy docker container
       community.docker.docker_container:
         image: lscr.io/linuxserver/resilio-sync:latest
         name: resilio-sync
         state: started
         env:
-           PUID: "1000"
-           PGID: "1000"
-           TZ: "America/Chicago"
-           UMASK: "000"
+          PUID: "1000"
+          PGID: "1000"
+          TZ: "America/Chicago"
+          UMASK: "000"
         ports:
           - "8889:8888"
           - "55555:55555"

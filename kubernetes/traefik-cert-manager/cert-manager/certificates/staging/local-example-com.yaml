@@ -11,5 +11,5 @@ spec:
     kind: ClusterIssuer
   commonName: "*.local.example.com"
   dnsNames:
-  - "local.example.com"
-  - "*.local.example.com"
+    - "local.example.com"
+    - "*.local.example.com"

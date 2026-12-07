@@ -5,22 +5,22 @@
   tasks:
     - name: Create new data volume for container
       community.docker.docker_volume:
-       name: tdarr-data
+        name: tdarr-data
     - name: Deploy docker container
       community.docker.docker_container:
         image: hcr.io/haveagitgat/tdarr:latest
         name: tdarr
         state: started
         env:
-           PUID: "1000"
-           PGID: "1000"
-           TZ: "America/Chicago"
-           UMASK: "000"
-           SERVERIP: "0.0.0.0"
-           SERVERPORT: "8266"
-           WEBUIPORT: "8265"
-           INTERNALNODE: "true"
-           NODEID: "InternalNode" 
+          PUID: "1000"
+          PGID: "1000"
+          TZ: "America/Chicago"
+          UMASK: "000"
+          SERVERIP: "0.0.0.0"
+          SERVERPORT: "8266"
+          WEBUIPORT: "8265"
+          INTERNALNODE: "true"
+          NODEID: "InternalNode"
         ports:
           - "8265:8265"
           - "8266:8266"

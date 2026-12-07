@@ -1,6 +1,6 @@
 version: '3'
 services:
- jackett:
+  jackett:
     image: lscr.io/linuxserver/jackett:latest
     container_name: jackett
     environment:
@@ -14,5 +14,5 @@ services:
       - 9117:9117
     restart: unless-stopped
 volumes:
-    jackett:
-        external: false
+  jackett:
+    external: false

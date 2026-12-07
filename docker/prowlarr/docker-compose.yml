@@ -1,6 +1,6 @@
 version: '3'
 services:
- prowlarr:
+  prowlarr:
     image: lscr.io/linuxserver/prowlarr:develop
     container_name: prowlarr
     environment:
@@ -13,5 +13,5 @@ services:
       - 9696:9696
     restart: unless-stopped
 volumes:
-    prowlarr:
-        external: false
+  prowlarr:
+    external: false

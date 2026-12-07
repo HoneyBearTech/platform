@@ -9,8 +9,4 @@
         name: Nginx Full
         comment: Allow NGINX
 
-    - name: Setup of UFW
-      ansible.builtin.import_playbook: ufw.yml
-
-
-
+- import_playbook: ufw.yml

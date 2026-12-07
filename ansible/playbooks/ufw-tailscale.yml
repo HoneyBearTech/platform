@@ -3,7 +3,7 @@
   hosts: "*"
   become: true
   tasks:
-    - name: Allow access over Tailscale 
+    - name: Allow access over Tailscale
       community.general.ufw:
         rule: allow
         interface: tailscale0
@@ -31,5 +31,3 @@
 
     - name: Restart SSH
       shell: sudo service ssh restart
-
-        

@@ -38,8 +38,8 @@ metadata:
   namespace: kube-system
 spec:
   accessModes:
-  - ReadWriteMany # I needed both for rw
-  - ReadWriteOnce # I needed both for rw
+    - ReadWriteMany # I needed both for rw
+    - ReadWriteOnce # I needed both for rw
   resources:
     requests:
-      storage: 128Mi    
+      storage: 128Mi

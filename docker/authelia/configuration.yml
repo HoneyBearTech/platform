@@ -30,7 +30,7 @@ authentication_backend:
       salt_length: 16
       parallelism: 8
       memory: 64
-      
+
 access_control:
   default_policy: deny
   rules:

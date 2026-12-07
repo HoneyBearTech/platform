@@ -2,7 +2,7 @@
 - name: Setup UFW for Servers
   hosts: "*"
   become: true
-  
+
 - import_playbook: ufw.yml
 
 - import_playbook: ufw-docker.yml

@@ -62,3 +62,6 @@ kubeconfig*
 talosconfig*
 *.pub
 *.key
+
+# Ansible log (log_path in ansible.cfg)
+/ansible.log
