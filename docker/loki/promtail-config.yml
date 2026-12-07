@@ -17,10 +17,10 @@ clients:
 #     labels:
 #       job: varlogs
 #       __path__: /var/log/*log
-  
-# docker logs  
+
+# docker logs
 scrape_configs:
-  - job_name: docker 
+  - job_name: docker
     pipeline_stages:
       - docker: {}
     static_configs:

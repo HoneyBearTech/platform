@@ -19,9 +19,9 @@ spec:
           requests:
             memory: "64Mi"
             cpu: "100m"
-          limits: 
+          limits:
             memory: "128Mi"
-            cpu: "250m" 
+            cpu: "250m"
         env:
           - name: API_KEY
             value: some-api-key

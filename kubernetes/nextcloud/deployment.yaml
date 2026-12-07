@@ -26,7 +26,7 @@ spec:
         env:
           - name: TZ
             value: "${TIMEZONE}"
-        ports: 
+        ports:
         - containerPort: 80
         volumeMounts:
         - mountPath: /var/www/html

@@ -5,10 +5,10 @@
   tasks:
   - name: Install Dependencies
     apt:
-      name: 
-       - ca-certificates 
-       - curl 
-       - gnupg 
+      name:
+       - ca-certificates
+       - curl
+       - gnupg
        - lsb-release
       state: present
       update_cache: true
@@ -19,14 +19,14 @@
       state: present
   - name: Add Docker Repository to apt
     apt_repository:
-      filename: docker 
+      filename: docker
       repo: deb [arch=amd64] https://download.docker.com/linux/ubuntu jammy stable
       state: present
   - name: Install Docker Engine
     apt:
-      name: 
-        - docker-ce 
-        - docker-ce-cli 
+      name:
+        - docker-ce
+        - docker-ce-cli
         - containerd.io
       state: present
       update_cache: true

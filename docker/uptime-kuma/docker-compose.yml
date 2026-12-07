@@ -7,7 +7,7 @@ services:
       - uptime_kuma:/app/data
     ports:
       - 3001:3001  # <Host Port>:<Container Port>
-    restart: always    
+    restart: always
 volumes:
     uptime_kuma:
         external: false

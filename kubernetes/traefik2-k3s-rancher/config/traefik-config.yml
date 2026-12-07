@@ -42,4 +42,4 @@ spec:
   - ReadWriteOnce # I needed both for rw
   resources:
     requests:
-      storage: 128Mi    
+      storage: 128Mi

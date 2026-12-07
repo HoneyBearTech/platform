@@ -10,4 +10,4 @@ services:
       - TZ=America/Chicago
     ports:
       - 8191:8191
-    restart: unless-stopped 
+    restart: unless-stopped

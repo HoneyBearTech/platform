@@ -2,8 +2,8 @@ apiVersion: traefik.containo.us/v1alpha1
 kind: IngressRoute
 metadata:
   name: gameserver-node-01-ingress
-  annotations: 
-    kubernetes.io/ingress.class: traefik-internal 
+  annotations:
+    kubernetes.io/ingress.class: traefik-internal
 spec:
   entryPoints:
     - websecure

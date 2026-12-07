@@ -1,6 +1,6 @@
 ---
 - name: Update pihole
-  hosts: 
+  hosts:
     - pihole
   serial: 1
   become: true
@@ -12,7 +12,7 @@
     - name: Remove dependencies that are no longer required
       apt:
         autoremove: yes
-        purge: yes    
+        purge: yes
     - name: pihole Update
       shell: pihole -up
     - name: Reboot Host(s)
@@ -20,4 +20,4 @@
         msg: "Reboot by Ansible"
         pre_reboot_delay: 5
         post_reboot_delay: 10
-        test_command: "whoami"    
+        test_command: "whoami"

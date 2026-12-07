@@ -19,5 +19,5 @@ spec:
       containers:
       - name: example-workload
         image: registry.example.com
-        ports: 
+        ports:
         - containerPort: 80

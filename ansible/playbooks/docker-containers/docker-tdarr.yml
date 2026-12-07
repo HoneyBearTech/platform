@@ -20,7 +20,7 @@
            SERVERPORT: "8266"
            WEBUIPORT: "8265"
            INTERNALNODE: "true"
-           NODEID: "InternalNode" 
+           NODEID: "InternalNode"
         ports:
           - "8265:8265"
           - "8266:8266"

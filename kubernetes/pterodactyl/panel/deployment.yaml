@@ -25,15 +25,15 @@ spec:
           requests:
             memory: "128Mi"
             cpu: "300m"
-          limits: 
+          limits:
             memory: "256Mi"
-            cpu: "500m" 
-        ports: 
+            cpu: "500m"
+        ports:
           - containerPort: 80
         env:
         - name: DB_PASSWORD
-          valueFrom: 
-            secretKeyRef: 
+          valueFrom:
+            secretKeyRef:
               key: DB_PASSWORD
               name: pterodactyl-panel
         - name: DB_DATABASE
@@ -47,12 +47,12 @@ spec:
         - name: SESSION_DRIVER
           value: "redis"
         - name: QUEUE_DRIVER
-          value: "redis" 
+          value: "redis"
         - name: REDIS_HOST
           value: "redis.example.com" # redis server ip or dns
         - name: REDIS_PASSWORD
-          valueFrom: 
-            secretKeyRef: 
+          valueFrom:
+            secretKeyRef:
               key: REDIS_PASSWORD
               name: pterodactyl-panel
         - name: DB_HOST

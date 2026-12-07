@@ -63,7 +63,7 @@ kubelet:
 
 kubeControllerManager:
   enabled: true
-  endpoints: # ips of servers 
+  endpoints: # ips of servers
     - 192.168.30.38
     - 192.168.30.39
     - 192.168.30.40

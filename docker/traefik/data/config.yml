@@ -1,5 +1,5 @@
 http:
- #region routers 
+ #region routers
   routers:
     proxmox:
       entryPoints:
@@ -89,7 +89,7 @@ http:
       middlewares:
         - default-headers
       tls: {}
-   
+
 
 #endregion
 #region services

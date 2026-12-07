@@ -22,4 +22,4 @@ services:
     restart: unless-stopped
 volumes:
     heimdall:
-        external: false    
+        external: false

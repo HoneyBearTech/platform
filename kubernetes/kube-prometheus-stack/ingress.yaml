@@ -3,8 +3,8 @@ kind: IngressRoute
 metadata:
   name: grafana-ingress
   namespace: monitoring
-  annotations: 
-    kubernetes.io/ingress.class: traefik-internal 
+  annotations:
+    kubernetes.io/ingress.class: traefik-internal
 spec:
   entryPoints:
     - websecure

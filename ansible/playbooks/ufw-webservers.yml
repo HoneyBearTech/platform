@@ -11,6 +11,3 @@
 
     - name: Setup of UFW
       ansible.builtin.import_playbook: ufw.yml
-
-
-
