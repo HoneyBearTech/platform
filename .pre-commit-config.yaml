@@ -17,10 +17,11 @@ repos:
     hooks:
       - id: yamllint
         args: [-c=.yamllint]
-  - repo: https://github.com/ansible-community/ansible-lint.git
-    rev: a058554b9bcf88f12ad09ab9fb93b267a214368f  # v6.8.6
+  - repo: https://github.com/ansible/ansible-lint
+    rev: b5609548ec49df35aabb89b6cb71de8f398cd195  # v26.11.1
     hooks:
       - id: ansible-lint
+        language_version: python3
   - repo: https://github.com/shellcheck-py/shellcheck-py
     rev: 4c7c3dd7161ef39e984cb295e93a968236dc8e8a  # v0.8.0.4
     hooks:

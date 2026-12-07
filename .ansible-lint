@@ -1,0 +1,11 @@
+---
+profile: min
+
+exclude_paths:
+  - .github/
+  - ansible/k3s/
+  - molecule/
+  - ansible/playbooks/tailscale_auth.yml
+  - site.yml
+  - reset.yml
+  - reboot.yml
