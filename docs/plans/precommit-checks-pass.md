@@ -38,7 +38,8 @@ All in one pull request, as separate commits so each kind of change can be revie
    *Check:* every re-indented file reads back to exactly the same data as before; the YAML check passes.
 4. **Fix the three broken files** above: move `services:` back to the left in the nginx compose file; in
    `docker-atlas-stack.yml` and `ufw-webservers.yml`, move the "run this other playbook" lines out of the task
-   list to the top level (the way `ansible/playbooks/ufw-docker-combined.yml` already does it), and correct the misspelt file name.
+   list to the top level (the way `ansible/playbooks/ufw-docker-combined.yml` already does it), and correct the
+   misspelt file name.
    *Check:* the YAML check passes; Ansible's task listing (`ansible-playbook --list-tasks`) shows each imported
    playbook as its own play, not as a task.
 5. **Bring ansible-lint up to date:** use its current release (v26.11.1), pinned to an exact commit like the other
