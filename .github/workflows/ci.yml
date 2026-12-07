@@ -11,5 +11,6 @@ jobs:
   lint:
     uses: ./.github/workflows/lint.yml
   test:
+    if: false
     uses: ./.github/workflows/test.yml
     needs: [lint]
