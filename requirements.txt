@@ -153,7 +153,7 @@ python-vagrant==1.0.0
     # via molecule-vagrant
 pytokens==0.4.1
     # via black
-pyyaml==6.0.1
+pyyaml==6.0.5
     # via
     #   -r requirements.in
     #   ansible-compat
