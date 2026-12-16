@@ -81,9 +81,9 @@ jinja2-time==0.2.0
     # via cookiecutter
 jmespath==1.1.0
     # via -r requirements.in
-jsonpatch==1.32
+jsonpatch==1.49
     # via -r requirements.in
-jsonpointer==2.3
+jsonpointer==3.12
     # via jsonpatch
 jsonschema==4.17.0
     # via
